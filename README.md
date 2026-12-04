@@ -1,10 +1,7 @@
 # FACT-SR
 
-**Scale-Invariant Multi-Task Learning for Faithful Aspect-Based Sentiment Reasoning**
-
 FACT-SR predicts the sentiment toward a specified aspect of a review and generates a three-hop rationale. A sentence can praise a laptop’s keyboard and criticize its battery. The model must explain the polarity of the requested aspect while keeping evidence about the other aspect separate.
 
-本仓库提供面向方面级情感分析的理据构建、Flan-T5 多任务训练与推理代码，以及在 SemEval-2014 Restaurant 和 Laptop 上的分类与理据诊断结果。
 
 ## Method
 
@@ -40,14 +37,6 @@ python Train_model/train_sft_final.py --help
 python Train_model/inference_sft.py --help
 ```
 
-| To do this | Start here |
-| --- | --- |
-| Exercise the rationale pipeline on an original synthetic example | [Teacher quick start](Faithful_rationale_construction/README.md) |
-| Obtain the benchmark and inspect the four local JSONL splits | [Data preparation and split manifest](data/README.md) |
-| Select an epoch on the training split, fine-tune a student, and run inference | [Student quick start](Train_model/README.md) |
-| Check which metrics were recomputed from archived predictions | [Evaluation records](results/README.md) |
-
-The public scripts were exercised with a mock teacher endpoint and a tiny randomly initialized T5 on CPU, including grouped cross-validation, LoRA and full fine-tuning, saving, reloading and inference. The benchmark scores in the table come from the historical experiments.
 
 ## Data and license
 
