@@ -1,0 +1,9 @@
+dataset,backbone,scale,method,nli_align,minicheck,alignscore,shr,mapa,evidence
+Restaurant,Flan-T5,250M,FACT-SR (D),82.14,58.71,63.79,31.12,79.39,manuscript
+Restaurant,Flan-T5,250M,w/o all constraints,79.73,56.53,63.01,37.76,72.81,manuscript
+Laptop,Flan-T5,250M,FACT-SR (D),67.71,57.88,47.94,34.32,69.90,manuscript
+Laptop,Flan-T5,250M,w/o all constraints,66.46,57.39,46.97,44.97,62.14,manuscript
+Restaurant,Flan-T5,11B,FACT-SR (D),85.36,65.36,64.19,21.94,85.96,manuscript
+Restaurant,Flan-T5,11B,w/o all constraints,84.02,63.33,63.51,29.59,81.14,manuscript
+Laptop,Flan-T5,11B,FACT-SR (D),83.70,63.55,52.33,31.36,74.76,manuscript
+Laptop,Flan-T5,11B,w/o all constraints,81.19,61.86,51.57,34.91,68.93,manuscript

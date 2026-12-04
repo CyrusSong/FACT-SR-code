@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Original synthetic review with two aspect-level annotations. -->
+<sentences>
+  <sentence id="demo-01">
+    <text>The thyme tart was delightful, but the rye bun was stale.</text>
+    <aspectTerms>
+      <aspectTerm term="thyme tart" polarity="positive" from="4" to="14"/>
+      <aspectTerm term="rye bun" polarity="negative" from="39" to="46"/>
+    </aspectTerms>
+  </sentence>
+</sentences>

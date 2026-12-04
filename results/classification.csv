@@ -1,0 +1,13 @@
+dataset,backbone,scale,method,accuracy_pct,macro_f1_pct,evidence
+Laptop,Flan-T5,11B,FACT-SR (D),87.77,85.22,prediction_counts
+Laptop,Flan-T5,11B,Vanilla SFT,84.64,81.38,prediction_counts
+Laptop,Flan-T5,250M,FACT-SR (D),83.39,80.17,prediction_counts
+Laptop,Flan-T5,250M,Vanilla SFT,81.98,77.84,manuscript
+Laptop,Qwen2.5-7B-Instruct,7B,FACT-SR (D),86.21,83.99,prediction_counts
+Laptop,Qwen2.5-7B-Instruct,7B,w/o all constraints,84.17,80.63,prediction_counts
+Restaurant,Flan-T5,11B,FACT-SR (D),92.77,89.24,prediction_counts
+Restaurant,Flan-T5,11B,Vanilla SFT,90.36,84.97,prediction_counts
+Restaurant,Flan-T5,250M,FACT-SR (D),89.91,85.12,prediction_counts
+Restaurant,Flan-T5,250M,Vanilla SFT,86.16,78.54,manuscript
+Restaurant,Qwen2.5-7B-Instruct,7B,FACT-SR (D),91.52,87.11,prediction_counts
+Restaurant,Qwen2.5-7B-Instruct,7B,w/o all constraints,89.64,83.35,prediction_counts

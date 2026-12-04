@@ -1,0 +1,12 @@
+# Historical environment record. Use requirements-training.txt for a tested student environment.
+# torch==1.10.1+cu111
+# transformers==4.25.1
+# accelerate==0.18.0
+# peft==0.5.0
+# numpy==1.23..5
+# tqdm==4.67.3
+# safetensors==0.7.0
+# tokenizers==0.13.3
+# huggingface-hub==0.36.2
+# openai>=1.0.0,<2.0.0
+-r requirements-training.txt

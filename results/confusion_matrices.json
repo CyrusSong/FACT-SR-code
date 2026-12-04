@@ -1,0 +1,251 @@
+{
+  "labels": [
+    "negative",
+    "neutral",
+    "positive"
+  ],
+  "rows": "gold",
+  "columns": "predicted",
+  "runs": [
+    {
+      "dataset": "Laptop",
+      "backbone": "Flan-T5",
+      "scale": "11B",
+      "method": "FACT-SR (D)",
+      "n_instances": 638,
+      "counts": [
+        [
+          120,
+          6,
+          2
+        ],
+        [
+          28,
+          116,
+          25
+        ],
+        [
+          4,
+          13,
+          324
+        ]
+      ]
+    },
+    {
+      "dataset": "Laptop",
+      "backbone": "Flan-T5",
+      "scale": "250M",
+      "method": "FACT-SR (D)",
+      "n_instances": 638,
+      "counts": [
+        [
+          114,
+          11,
+          3
+        ],
+        [
+          39,
+          111,
+          19
+        ],
+        [
+          9,
+          25,
+          307
+        ]
+      ]
+    },
+    {
+      "dataset": "Laptop",
+      "backbone": "Qwen2.5-7B-Instruct",
+      "scale": "7B",
+      "method": "FACT-SR (D)",
+      "n_instances": 638,
+      "counts": [
+        [
+          119,
+          7,
+          2
+        ],
+        [
+          27,
+          118,
+          24
+        ],
+        [
+          3,
+          25,
+          313
+        ]
+      ]
+    },
+    {
+      "dataset": "Laptop",
+      "backbone": "Qwen2.5-7B-Instruct",
+      "scale": "7B",
+      "method": "w/o all constraints",
+      "n_instances": 638,
+      "counts": [
+        [
+          123,
+          3,
+          2
+        ],
+        [
+          37,
+          94,
+          38
+        ],
+        [
+          6,
+          15,
+          320
+        ]
+      ]
+    },
+    {
+      "dataset": "Restaurant",
+      "backbone": "Flan-T5",
+      "scale": "11B",
+      "method": "FACT-SR (D)",
+      "n_instances": 1120,
+      "counts": [
+        [
+          175,
+          18,
+          3
+        ],
+        [
+          11,
+          153,
+          32
+        ],
+        [
+          2,
+          15,
+          711
+        ]
+      ]
+    },
+    {
+      "dataset": "Restaurant",
+      "backbone": "Flan-T5",
+      "scale": "250M",
+      "method": "FACT-SR (D)",
+      "n_instances": 1120,
+      "counts": [
+        [
+          165,
+          19,
+          12
+        ],
+        [
+          13,
+          135,
+          48
+        ],
+        [
+          7,
+          14,
+          707
+        ]
+      ]
+    },
+    {
+      "dataset": "Restaurant",
+      "backbone": "Qwen2.5-7B-Instruct",
+      "scale": "7B",
+      "method": "FACT-SR (D)",
+      "n_instances": 1120,
+      "counts": [
+        [
+          178,
+          14,
+          4
+        ],
+        [
+          19,
+          136,
+          41
+        ],
+        [
+          1,
+          16,
+          711
+        ]
+      ]
+    },
+    {
+      "dataset": "Restaurant",
+      "backbone": "Qwen2.5-7B-Instruct",
+      "scale": "7B",
+      "method": "w/o all constraints",
+      "n_instances": 1120,
+      "counts": [
+        [
+          175,
+          19,
+          2
+        ],
+        [
+          27,
+          115,
+          54
+        ],
+        [
+          3,
+          11,
+          714
+        ]
+      ]
+    },
+    {
+      "dataset": "Laptop",
+      "backbone": "Flan-T5",
+      "scale": "11B",
+      "method": "Vanilla SFT",
+      "n_instances": 638,
+      "counts": [
+        [
+          123,
+          4,
+          1
+        ],
+        [
+          40,
+          103,
+          26
+        ],
+        [
+          9,
+          18,
+          314
+        ]
+      ]
+    },
+    {
+      "dataset": "Restaurant",
+      "backbone": "Flan-T5",
+      "scale": "11B",
+      "method": "Vanilla SFT",
+      "n_instances": 1120,
+      "counts": [
+        [
+          175,
+          19,
+          2
+        ],
+        [
+          21,
+          125,
+          50
+        ],
+        [
+          1,
+          15,
+          712
+        ]
+      ]
+    }
+  ]
+}

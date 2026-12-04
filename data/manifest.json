@@ -1,0 +1,40 @@
+{
+  "restaurant_train": {
+    "records": 3602,
+    "polarity_counts": {
+      "negative": 805,
+      "neutral": 633,
+      "positive": 2164
+    },
+    "canonical_jsonl_sha256": "a13fe5e22341942fbb7003cef973d136da1f2d92e9ff48aabb26d711eb57e3ef"
+  },
+  "restaurant_test": {
+    "records": 1120,
+    "polarity_counts": {
+      "negative": 196,
+      "neutral": 196,
+      "positive": 728
+    },
+    "canonical_jsonl_sha256": "67810fc35e3a3e3e4906c97ffdbc8b85828b43fefaff22d09e4e80ef4614ba92",
+    "test_rows_also_in_train": 1
+  },
+  "laptop_train": {
+    "records": 2313,
+    "polarity_counts": {
+      "negative": 866,
+      "neutral": 460,
+      "positive": 987
+    },
+    "canonical_jsonl_sha256": "b17669b8e78a382f9edb29ba5e7fa835b242789d45b7b2ac14df4a13f63b40d5"
+  },
+  "laptop_test": {
+    "records": 638,
+    "polarity_counts": {
+      "negative": 128,
+      "neutral": 169,
+      "positive": 341
+    },
+    "canonical_jsonl_sha256": "3ea7e73719aefa62ee72ffab2eb53586b62395e85c7ef2affd2eb7fcb9071f4c",
+    "test_rows_also_in_train": 1
+  }
+}
