@@ -19,7 +19,7 @@ Macro-F1 (%), DeepSeek-supervised FACT-SR. Each arrow runs from the indicated co
 | Flan-T5 11B | Label-only Vanilla SFT | 84.97 → **89.24** (+4.27) | 81.38 → **85.22** (+3.84) |
 | Qwen2.5-7B-Instruct | Same checked rationales, three constraints disabled | 83.35 → **87.11** (+3.76) | 80.63 → **83.99** (+3.36) |
 
-The Flan-T5 rows reproduce the study’s table. The archived 250M Laptop Vanilla SFT predictions give 77.59 Macro-F1 when rescored, compared with 77.84 in that table. An instance-level export for the 250M Restaurant Vanilla SFT run was unavailable. Both Qwen differences were verified from archived predictions. The executable student in this repository is Flan-T5. The Qwen row documents the separately evaluated decoder-only adaptation. [Result tables and audit](results/README.md)
+The Flan-T5 rows reproduce the study’s table. The archived 250M Laptop Vanilla SFT predictions give 77.59 Macro-F1 when rescored, compared with 77.84 in that table. An instance-level export for the 250M Restaurant Vanilla SFT run was unavailable. Both Qwen differences were verified from archived predictions. The Qwen row documents the decoder-only FACT-SR experiment before DPO post-training. [Result tables and audit](results/README.md)
 
 The ten prediction-backed rows can be recomputed from their public confusion matrices with the Python standard library.
 
@@ -37,6 +37,7 @@ python Train_model/train_sft_final.py --help
 python Train_model/inference_sft.py --help
 ```
 
+For Qwen2.5-7B-Instruct, `python -m Train_model.qwen_dpo --help` exposes the causal FACT-SR cold start, preference construction, LoRA-DPO training and generation. Training can also start from an existing Qwen FACT-SR LoRA adapter. [Qwen training commands](Train_model/qwen_dpo/README.md)
 
 ## Data and license
 
