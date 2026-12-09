@@ -2,7 +2,7 @@
 
 This module trains `Qwen/Qwen2.5-7B-Instruct` to predict aspect polarity and generate a three-hop explanation. The Explain stream compares two explanations that reach the same correct polarity but cite evidence for different aspects. The Predict stream compares a gold polarity with an actual error from the initial teacher. Each domain uses its own reference adapter and preference file.
 
-Run the commands from the repository root. Install the PyTorch build for your GPU and the student dependencies. The default configuration uses BF16 LoRA on one CUDA device, rank 16, a DPO learning rate of `5e-6` and `beta=0.1`. Model commands accept `--model` for a local snapshot, `--config` for a different training configuration and `--seed` for a training seed. [Default configuration](qwen7b.json)
+Run the commands from the repository root. Install the PyTorch build for your GPU and the student dependencies. The default configuration uses BF16 LoRA on one CUDA device, rank 64, a DPO learning rate of `5e-6` and `beta=0.1`. Model commands accept `--model` for a local snapshot, `--config` for a different training configuration and `--seed` for a training seed. [Default configuration](qwen7b.json)
 
 ```bash
 python -m pip install -r requirements-training.txt
