@@ -177,12 +177,6 @@ def _save_epoch(model, optimizer, scaler, history, directory, epoch):
 
 
 def train_stage(cfg, stage, rows, output, reference=None, dev_rows=None):
-    """Fit one adapter. Epoch checkpoints resume automatically on an identical input.
-
-    For all post-training stages reference must point to the common SFT adapter.
-    With SFT dev rows, report teacher-forced completion NLL each epoch; always keep
-    the pre-specified final epoch. Human evaluation remains a separate workflow.
-    """
     if stage not in ("sft", "chosen", "hard", "easy", "anchored") or not rows:
         raise ValueError(f"Invalid or empty stage: {stage}")
     if stage != "sft" and reference is None:
